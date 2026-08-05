@@ -15,7 +15,7 @@ class Restaurante():
 
     @classmethod # converte uma função para classe de metodo
     def listar_restaurantes(cls):
-        print(f'{'Nome Restaurante'.ljust(25)} | {'Categoria'.ljust(25)} | {'Status'.ljust(25)} | {'Avaliação'.ljust(25)} ')
+        print(f'{'Nome Restaurante'.ljust(25)} | {'Categoria'.ljust(25)} | {'Status'.ljust(25)} | {'Avaliações'.ljust(25)} ')
         for restaurante in cls.restaurantes:
             print(f'{restaurante._nome.ljust(25)} | {restaurante._categoria.ljust(25)} | {restaurante.ativo.ljust(25)} | {restaurante.media_avaliacao.ljust(25)}')
             
